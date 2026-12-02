@@ -1,10 +1,10 @@
 Name:		python-channels
 Version:	4.3.2
-Release:	1
+Release:	2
 Summary:	Brings async, event-driven capabilities to Django.
 License:	BSD-3-Clause
 Group:		Development/Python
-URL:		http://github.com/django/channels
+URL:		https://github.com/django/channels
 Source0:	channels-4.3.2.tar.gz
 BuildArch:	noarch
 BuildSystem:	python
